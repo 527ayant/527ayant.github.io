@@ -69,14 +69,12 @@ nav a:hover {
 }
 
 .avatar {
-  width: 115px;
-  height: 115px;
-  background: white;
+  width: 140px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-size: 60px;
-  box-shadow: 0 10px 30px #e7a6bd55;
   animation: float 4s ease-in-out infinite;
 }
 
@@ -287,7 +285,17 @@ footer {
 
 <header class="hero" id="home">
 
-  <div class="avatar">🌸</div>
+<div class="avatar">
+  <img src="bear.jpg.jpg" alt="抱着鲜花的小熊"
+       style="
+         width: 140px;
+         height: 140px;
+         object-fit: cover;
+         border-radius: 50%;
+         border: 5px solid white;
+         box-shadow: 0 8px 25px #efb6ca80;
+       ">
+</div>
 
   <p class="japanese">
     はじめまして
